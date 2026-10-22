@@ -61,9 +61,6 @@ Python, Data science, Data Analysis, ML, NLP, Neural Networks, LLMs
   <a href=https://www.linkedin.com/in/denys-horsh%D1%81ov/" target="_blank">
     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIaMRGRXIcw7PLuQwrNT3owQpigxHG_LJNWQ&s" alt="опис" width="50"/>
   </a>
-  <a href="https://www.facebook.com/share/1S2tiFtgRM/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/2048px-2021_Facebook_icon.svg.png" alt="опис" width="50"/>
-  </a>
 </div>
 
 ## GitHub stats
