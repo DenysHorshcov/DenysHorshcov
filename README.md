@@ -39,7 +39,8 @@ Python, Data science, Data Analysis, ML, NLP, Neural Networks, LLMs
 
 - [Analysis of Sport Participation in the EU](https://github.com/DenysHorshcov/analysis_sport_EU)  
 - [Analysis of NVIDIA Videocard Popularity & Stocks](https://github.com/DenysHorshcov/analysis_popularity_videocards_and_stocks_NVDIA)  
-- [User Conversion Funnel Analysis](https://github.com/DenysHorshcov/analysis_users_conversion)
+- [User Conversion Funnel Analysis](https://github.com/DenysHorshcov/analysis_users_conversion)  
+- [Road Defect Detection (YOLO)](https://github.com/DenysHorshcov/road-defect-detection)
 
 
 ## 🧾 Non-Programming Facts
