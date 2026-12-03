@@ -37,6 +37,7 @@ Python, Data science, Data Analysis, ML, NLP, Neural Networks, LLMs
 
 ## My Projects
 
+- [E-mail Campaign A/B Test (SQL, Python, Power BI)](https://github.com/DenysHorshcov/analysis_ab_test_email_campaign)  
 - [Analysis of Sport Participation in the EU](https://github.com/DenysHorshcov/analysis_sport_EU)  
 - [Analysis of NVIDIA Videocard Popularity & Stocks](https://github.com/DenysHorshcov/analysis_popularity_videocards_and_stocks_NVDIA)  
 - [User Conversion Funnel Analysis](https://github.com/DenysHorshcov/analysis_users_conversion)  
